@@ -1,11 +1,13 @@
 {
   "applicationId": "com.myproperty360.app",
   "version": "1.0.0",
-  "buildNumber": 2,
-  "filename": "myProperty360-1.0.0-build2.apk",
+  "buildNumber": 3,
+  "filename": "myProperty360-1.0.0-build3.apk",
   "latestFilename": "myProperty360.apk",
-  "sourceCommit": "18a09ecde54485a26200bdb60874fec98b71845c",
-  "buildTime": "2026-08-02T19:52:47+02:00",
-  "sha256": "B07849469C45F00E330EC88BDFACD8CE8CBECAE9A4D4DEAAC063B3EB40F2CC59",
-  "fileSizeBytes": 102396515
+  "apkUrl": "https://github.com/karaboluka/myproperty360-downloads/raw/refs/heads/main/myProperty360.apk",
+  "releaseNotes": "Tighter mobile layouts, a larger launcher icon, and status-bar-safe navigation.",
+  "sourceCommit": "21bfc026bd3a110ebf8ce8d74b3560c45bf88817",
+  "buildTime": "2026-08-08T15:37:42+02:00",
+  "sha256": "AAD7FAC47440713A3411485AF18CBFA9150F44FC2F925661B1F34752254EAAA6",
+  "fileSizeBytes": 103477466
 }
