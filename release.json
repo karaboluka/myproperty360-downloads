@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "buildNumber": 1795974351,
+  "buildNumber": 1796128178,
   "apkUrl": "https://github.com/karaboluka/myproperty360-downloads/releases/download/android-latest/myProperty360.apk",
-  "releaseNotes": "Android publishing: keep the public fallback copy in sync with each release (#137)",
-  "publishedAt": "2026-11-29T17:45:51Z"
+  "releaseNotes": "Security and reliability improvements.",
+  "publishedAt": "2026-12-01T12:29:38Z"
 }
